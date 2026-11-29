@@ -1,5 +1,11 @@
 #
-updated last.::00250011026:12::00sulu..  . .
+updated last.::00250011026:12::00sulu..  . ./.
+#
+##
+##
+# n o t e (global headlines))..  . ./.
+https://ledene.net/pages/globalnewsheadlines.html
+#
 ##
 ##
 # .-1-T-...ART-...txt...-

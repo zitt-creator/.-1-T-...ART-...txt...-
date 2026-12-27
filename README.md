@@ -17,7 +17,8 @@ artletters^¢
 ##
 #
 #####
-#
+# ai controlled
+(doesn't work, when the wrong people are between it)
 # <img width="2698" height="1472" alt="1000625367" src="https://github.com/user-attachments/assets/48d202e2-84f1-4db1-afa2-c9e92973d130" />
 #
 #

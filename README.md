@@ -3,12 +3,8 @@ updated last.::00027001200026:12::00sulu..  . ./.
 #
 ##
 ##
-# n o t e..  . ./.
 #
-#
-/.
-##
-##
+#####
 # ..  . ./....../....../....../.
 # .-1-T-...ART-...txt...-
 artletters^¢
@@ -24,7 +20,7 @@ artletters^¢
 #
 ##
 ##
-#
+# ..  . ./.
 #####
 #
 # <img width="1408" height="768" alt="1000070199" src="https://github.com/user-attachments/assets/e9e213ab-f146-4e9f-a7b5-213aa8459c1d" />
@@ -55,8 +51,9 @@ Fú shí qí shí; fēi ěr shí yě.
 #
 #
 # 「s路通羅馬；價格由路徑決定。」
-#
+# agopolo Abendkasse
 # <img width="2816" height="1536" alt="1000069719" src="https://github.com/user-attachments/assets/e0a62605-1dc7-446b-9fd3-d8ef63b52810" />
+#
 #####
 # /.
 ##
@@ -67,7 +64,7 @@ Fú shí qí shí; fēi ěr shí yě.
 #
 ::
 #####
-#
+# n o t e s
 ::
 # <img width="1792" height="2400" alt="1000069671" src="https://github.com/user-attachments/assets/7d69fe28-046b-4653-927e-ee19a25d7fe3" />
 # <img width="896" height="1200" alt="1000069668" src="https://github.com/user-attachments/assets/f4b33047-29e2-466a-b3e9-9d2a5aaedfd8" />

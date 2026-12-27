@@ -1,11 +1,10 @@
 # r e a d m e..  . ./.
-updated last.::00300011026:12::00sulu..  . ./.
+updated last.::00027001200026:12::00sulu..  . ./.
 #
 ##
 ##
 # n o t e..  . ./.
 #
-https://ledene.net..  . ./.Z.ITT's test-area
 #
 /.
 ##
@@ -19,6 +18,9 @@ artletters^¢
 #
 #####
 #
+# <img width="2698" height="1472" alt="1000625367" src="https://github.com/user-attachments/assets/48d202e2-84f1-4db1-afa2-c9e92973d130" />
+
+
 # <img width="1408" height="768" alt="1000070199" src="https://github.com/user-attachments/assets/e9e213ab-f146-4e9f-a7b5-213aa8459c1d" />
 #
 # 

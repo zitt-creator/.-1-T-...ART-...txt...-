@@ -4,8 +4,6 @@ updated last.::00300011026:12::00sulu..  . ./.
 ##
 ##
 # n o t e..  . ./.
-# (global  ----  news..  . ./.headlines))..  . ./.
-https://ledene.net/pages/globalnewsheadlines.html
 #
 https://ledene.net..  . ./.Z.ITT's test-area
 #

@@ -84,12 +84,6 @@ train it for playing a game in a way that evolves through live input..  . ./.
 ##
 #
 ::
-
-#
-# n o t e
-# g r o u n d i n g..  . .    /.(extra)).PE
-/.    ..  . .    ///.
-# condensing
 #
 # ;      -----|-----
 #### ;::  ----|----

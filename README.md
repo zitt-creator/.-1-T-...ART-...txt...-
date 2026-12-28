@@ -48,7 +48,7 @@ Fú shí qí shí; fēi ěr shí yě.
 #
 #
 # 「s路通羅馬；價格由路徑決定。」
-# agopolo Abendkasse
+# agopolo(Neugericht)  -- Abendkasse
 # <img width="2816" height="1536" alt="1000069719" src="https://github.com/user-attachments/assets/e0a62605-1dc7-446b-9fd3-d8ef63b52810" />
 Ihr habt euer Anrecht auf einen Sitzplatz verloren; wir nicht. Wer einen Krieg beginnt muss auch die Rechnung bezahlen können.
 #

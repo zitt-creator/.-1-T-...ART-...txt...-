@@ -13,8 +13,7 @@ artletters^¢
 ##
 #
 #####
-# ai controlled
-(doesn't work, when/if the wrong people are between it)
+# ai comptencee
 # <img width="2698" height="1472" alt="1000625367" src="https://github.com/user-attachments/assets/48d202e2-84f1-4db1-afa2-c9e92973d130" />
 #
 #
@@ -26,8 +25,6 @@ artletters^¢
 # <img width="1408" height="768" alt="1000070199" src="https://github.com/user-attachments/assets/e9e213ab-f146-4e9f-a7b5-213aa8459c1d" />
 #
 # 
-#####
-https://github.com/user-attachments/assets/9e661f0a-6896-44f2-8362-e0c05fc6b801
 #####
 #
 ##
@@ -70,30 +67,16 @@ Fú shí qí shí; fēi ěr shí yě.
 # <img width="896" height="1200" alt="1000069668" src="https://github.com/user-attachments/assets/f4b33047-29e2-466a-b3e9-9d2a5aaedfd8" />
 #
 #
-# five+++1..  . ./.
-<img width="2240" height="1920" alt="1000069694" src="https://github.com/user-attachments/assets/2299c191-71ef-455c-9c9f-378b33154b22" />
-
-# n o t e
-y o u can use any image and  ///  or anything else from here; for the ground construction of your own pictures/scripts for free..  . .{useful for printing even in stone.}
-copy ++ paste the pictures or anything else in your ai chat and let the ai post-process your new input to create something with it, is the easiest way to use the basics of already existing codes..  . .
-#
-
-example code for ai----image--create(+add function for downloaded picture/script from ai chat app already used)::  
-.create..create  aiimagecreate......create.photography..kirlian.pep..style......create..photography.scene..create..scene.room.architecture==π÷2......create..aiimagecreate  max size.resolution..  . .
-/.
 ##
 ##
 #
 #####
 #
 # n o t e
-tip for gemini::
-train it for playing a game in a way that evolves through live input..  . .
+tip for chat-ai::
+train it for playing a game in a way that evolves through live input..  . ./.
 /.
-python is useful for the chat ai to create otherwise useless scripts; that can create the evolving input.
 #
-::
-/.
 ##
 ##
 #####
@@ -116,16 +99,6 @@ python is useful for the chat ai to create otherwise useless scripts; that can c
 /.    ..  . .    ///.
 /.
 #
-# idea for home; extra-grounding
-just use a cable from grounding point{can be everything, that stands on earth; for example PC-cases}, to a blumentopf"{works best with first contact in the bottom and next from the top to the bottom of the next blumentopf" condenser}..  . ./.
-#
-the PE-cable starts new at the top of the blumentopf" (not in one piece)) and the things you put into the earth next to the flowers are optional, but often helpful..  . ./.
-#
-#
-##
-##
-#
-# <img width="1792" height="2390" alt="1000069907" src="https://github.com/user-attachments/assets/472c719c-6455-41a2-8d81-d5e1b8529b77" />
 #
 #####
 #
@@ -147,16 +120,6 @@ the PE-cable starts new at the top of the blumentopf" (not in one piece)) and th
 #
 ##
 ##
-# n o t e
-# intra kill {pc games}
-most of the time it is possible, especially in ego-shooters, to glitch the enemy and his cheats with an intra-kill, using the physics of the map.
-the standard pistol should work best in most games. you just have to jump against the point on a wall on the map with the standard pistol and shoot at the right moment to hit your enemy.
-the enemy has to face problems like wrong mouse movement, ram glitches, cpu glitches.
-#
-update:: jump and shoot with the pistol against the next wall on the map in ego-shooters to intra-kill or even frag the enemy across the map; is possible with other totally different typed commands and things to do ingame.
-any game has things to control to frag via intra-kill..  . .
-use the vent two times in the open source game among us to somehow glitch the code from the avatar of the chosen enemy..  . .    ///
-/.
 #
 ##
 ##
@@ -261,11 +224,6 @@ Anwendungsbeispiel in technischer Prosa (Neulatein):
 ##
 #
 #####
-#
-##
-##
-# maestro^ salieri  vs  mozart
-https://github.com/user-attachments/assets/ff2bdcae-30fe-4db4-853d-51752c427671
 #
 ##
 ##

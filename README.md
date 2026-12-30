@@ -95,6 +95,7 @@ Ihr habt euer Anrecht auf einen Sitzplatz verloren; wir nicht. Wer einen Krieg b
 #
 ##
 ##
+# ladrita
 ::
 <img width="896" height="1200" alt="1000000319" src="https://github.com/user-attachments/assets/e81fca1a-0785-4d09-9d8b-42176f389878" />
 # ::

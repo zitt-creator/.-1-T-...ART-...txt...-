@@ -1,5 +1,5 @@
 # r e a d m e..  . ./.
-updated last.::00028001200026:12::00sulu..  . ./.
+updated last.::00030001200026:12::00sulu..  . ./.
 #
 ##
 ##
@@ -15,6 +15,7 @@ artletters^¢
 #####
 # ai comptence^
 # <img width="2698" height="1472" alt="1000625367" src="https://github.com/user-attachments/assets/48d202e2-84f1-4db1-afa2-c9e92973d130" />
+don't rob working people
 #
 #
 ##
@@ -22,7 +23,7 @@ artletters^¢
 # ..  . ./.
 #####
 #
-# <img width="1408" height="768" alt="1000070199" src="https://github.com/user-attachments/assets/e9e213ab-f146-4e9f-a7b5-213aa8459c1d" />
+#
 #
 # 
 #####
@@ -63,6 +64,7 @@ Ihr habt euer Anrecht auf einen Sitzplatz verloren; wir nicht. Wer einen Krieg b
 ::
 #####
 # n o t e s
+# ai creations
 ::
 # <img width="1792" height="2400" alt="1000069671" src="https://github.com/user-attachments/assets/7d69fe28-046b-4653-927e-ee19a25d7fe3" />
 # <img width="896" height="1200" alt="1000069668" src="https://github.com/user-attachments/assets/f4b33047-29e2-466a-b3e9-9d2a5aaedfd8" />
@@ -73,100 +75,7 @@ Ihr habt euer Anrecht auf einen Sitzplatz verloren; wir nicht. Wer einen Krieg b
 #
 #####
 #
-# n o t e
-tip for chat-ai::
-train it for playing a game in a way that evolves through live input..  . ./.
-/.
-#
-##
-##
-#####
-##
-##
-#
-::
-#
-# ;      -----|-----
-#### ;::  ----|----
-#### ;::   ---|---
-#### ;::    --|--
-#### ;::     -|-
-/.    ..  . .    ///.
-/.
-#
-#
-#####
-#
-# n o t e
-# search-engine-optimizing
-1. The Core Stages of Crawling
- * Discovery (Seed URLs): Crawlers start with a list of known URLs (seeds) or XML sitemaps and follow hyperlinks to discover new pages.
- * Fetching: The crawler requests the page content from the web server using a bot (like Googlebot).
- * Parsing & Rendering: The system analyzes the raw HTML, extracts metadata and links, and sometimes executes JavaScript to render dynamic content.
- * Indexing: Extracted data is structured and stored in massive search databases so it can be retrieved instantly when a user runs a search query.
-2. Key Politeness & Control Policies
- * Robots.txt: Directives left by site owners telling crawlers which directories or pages are allowed or forbidden.
- * Crawl Rate: Mechanisms designed to prevent overloading a web server with too many requests at once..  . .
-..  . .
-/.
-##
-##
-#####
-#
-##
-##
-#
-##
-##
-#
-#####
-##
-##
-# n o t e
-# casino-(in))game::    sabacc..  . .{+}..  . .
-Sabacc is the premier high-stakes casino card game in the Star Wars universe, famously blending mechanics from Blackjack and Poker with unpredictable card shifts.
-The rules vary slightly depending on which variant you are playing (e.g., Classic Sabacc, Coruscant Shift, or Kessel Sabacc as seen in Star Wars Outlaws). Below is the breakdown for the standard Classic Sabacc rules, followed by details on how to play online.
-Core Gameplay Mechanics (Classic Sabacc)
-1. Objective
-Your goal is to build a hand total as close to +23 or -23 as possible without exceeding 23 or dropping below -23 (which results in a "bomb out").
-2. The Deck & Pots
- * The Deck: Contains 76 cards across 4 suits (Staves, Flasks, Sabers, Coins) with values from 1 to 15, plus ranked cards and face cards with negative values (ranging from -2 to -17) and an "Idiot" card (0).
- * Two Pots:
-   * Main Pot: Won by the player with the best hand at the end of the round.
-   * Sabacc Pot: A progressive pot won only by securing an absolute perfect hand.
-3. Structure of a Turn
-Every round consists of four main phases:
- * Ante & Deal: Each player bets credits into both pots. Players are dealt 2 cards face down.
- * Draw / Trade Phase: On your turn, you may:
-   * Draw: Take 1 new card from the deck.
-   * Trade: Swap 1 card from your hand with 1 from the deck/discard.
-   * Stand: Keep your current hand.
- * Betting Phase: Players bet, raise, call, or fold into the Main Pot, just like in Poker.
- * The Sabacc Shift (The Twist): After betting, two dice are rolled. If the dice show matching numbers (a double), a Sabacc Shift occurs! All players must discard their un-locked cards, shuffle them back into the deck, and draw new ones.
-   * Protection: Players can place cards into the "Interference Field" / "Static Field" to lock their values and protect them from shifting.
-4. Winning Hands (Rankings)
- * Idiot's Array (Best Possible Hand): An Idiot (0), a 2, and a 3 (literally reading 0-2-3). Beats a Pure Sabacc!
- * Pure Sabacc: A total sum of exactly +23 or -23. (Takes both Main and Sabacc Pots).
- * Highest Absolute Value: If no one has a perfect hand when called, the player closest to 23 (or -23) wins the Main Pot.
- * Bombing Out: Going over +23, under -23, or finishing with a 0 without an Idiot's Array disqualifies your hand.
-How to Play Sabacc Online
-While there is no single official standalone "Sabacc Casino MMO," you can play online in several active communities:
- * Browser & Fan-Made Web Apps:
-   * Outer Rim Sabacc League / Daily Sabacc: Community-driven web apps where you can play live Sabacc matches against other players or AI in real time via your browser.
- * Tabletop Simulator (Steam):
-   * The most popular way to play online. Search the Steam Workshop for Sabacc to find custom-scripted 3D tables featuring automated shuffling, betting chips, and dice rollers for multi-player games.
- * Star Wars: Outlaws (Single Player / In-Game):
-   * Star Wars Outlaws features a fully realized Kessel Sabacc mini-game with custom Shift Tokens, bluffing mechanics, and high-stakes casino tables.
- * VR & Fan Games:
-   * Custom Sabacc rooms exist across VR Chat and fan-made Star Wars Discord gaming servers.
-#
-##
-##
-# ::
-#####
-#
-##
-##
+#  
 # w
 #
 ##

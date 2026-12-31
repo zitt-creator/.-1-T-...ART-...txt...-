@@ -1,5 +1,5 @@
 # r e a d m e..  . ./.
-updated last.::00030001200026:12::00sulu..  . ./.
+updated last.::00031001200026:12::00sulu..  . ./.
 #
 ##
 ##
@@ -48,9 +48,7 @@ Fú shí qí shí; fēi ěr shí yě.
 #
 #
 # 「s路通羅馬；價格由路徑決定。」
-# agopolo(Neugericht)  -- Abendkasse
-# <img width="2816" height="1536" alt="1000069719" src="https://github.com/user-attachments/assets/e0a62605-1dc7-446b-9fd3-d8ef63b52810" />
-Einigkeit wird Recht erschaffen.
+#
 #
 #####
 # /.
